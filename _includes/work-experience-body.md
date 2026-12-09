@@ -3,14 +3,6 @@
   in exactly one place.
 -->
 
-### Ongoing Research
-**EURECOM & collaborators**<br>
-*2026 – present*
-
-- Communication vs. load balancing in mixture-of-experts models: expert placement as a distributed computing problem with routing-driven random demands; converse bounds and placements learned from observed routing data.
-- Beyond independent sampling: extending the limits to correlated demands, with counting and min-entropy converse arguments.
-- Certified resource budgets: distribution-free, finite-sample guarantees for system budgets calibrated from data.
-
 ### Doctoral Researcher
 **EURECOM / Sorbonne Université** · Biot, France<br>
 *April 2023 – July 2026 · Supervisor: Prof. Petros Elia*
