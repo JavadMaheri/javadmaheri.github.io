@@ -7,7 +7,7 @@ author_profile: true
 description: "Contact Javad Maheri — PhD, EURECOM / Sorbonne Université, Sophia Antipolis, France."
 ---
 
-**Email:** [j.maheri95@gmail.com](mailto:j.maheri95@gmail.com)
+**Email:** [Javad.Maheri@eurecom.fr](mailto:Javad.Maheri@eurecom.fr)
 
 **Affiliation:** EURECOM / Sorbonne Université
 

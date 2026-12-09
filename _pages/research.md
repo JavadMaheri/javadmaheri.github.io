@@ -46,12 +46,6 @@ Publications
 {% endfor %}
 {% endfor %}
 
-Current directions
-======
-- **Communication vs. load balancing in mixture-of-experts models:** expert placement as a distributed computing problem with routing-driven random demands; converse bounds and placements learned from observed routing data.
-- **Beyond independent sampling:** extending the limits above to correlated demands, with counting and min-entropy converse arguments.
-- **Certified resource budgets:** distribution-free, finite-sample guarantees for system budgets calibrated from data.
-
 Talks and service
 ======
 <!-- TODO(user): send me a list of talks / reviewing / TPC service, or say

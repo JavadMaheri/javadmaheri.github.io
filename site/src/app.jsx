@@ -958,7 +958,7 @@ const EurecomIcon = ({ className = "h-[18px] w-[18px]" }) => (
 );
 
 const SOCIALS = [
-  { label: "Email", href: "mailto:j.maheri95@gmail.com", icon: <MailIcon /> },
+  { label: "Email", href: "mailto:Javad.Maheri@eurecom.fr", icon: <MailIcon /> },
   { label: "Google Scholar", href: SCHOLAR_URL, icon: <BrandIcon d={SCHOLAR_PATH} />, external: true },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/javad-maheri-845049169", icon: <BrandIcon d={LINKEDIN_PATH} />, external: true },
   { label: "ORCID", href: "https://orcid.org/0009-0005-7148-713X", icon: <BrandIcon d={ORCID_PATH} />, external: true },
@@ -995,7 +995,6 @@ const CHESS_LINKS = [
 ];
 
 const NEWS = [
-  { when: "Now", text: "Working on communication vs. load balancing in mixture-of-experts models, where the router draws the requested computations at every step.", href: homeHref("about") },
   { when: "Sep 2026", text: "PhD awarded by Sorbonne Université · EURECOM.", href: homeHref("about") },
   { when: "Jul 2026", text: "Defended my PhD thesis, Universally Optimal Combinatorial Schemes for Distributed Computing and Learning.", href: homeHref("about") },
   { when: "Jun 2026", text: "New preprint: Fundamental Limits of Hypergraph Edge Partitioning under Independent Edge Sampling — submitted to IEEE Transactions on Information Theory.", href: researchHref("hypergraph-partitioning", "paper-hypergraph-edge-partitioning") },
@@ -1025,11 +1024,6 @@ const COURSEWORK = [
   { area: "Analysis & discrete math", courses: [["Real Analysis I", "20.0"], ["Real Analysis II", "20.0"], ["Engineering Mathematics", "19.9"], ["Graph Theory", "17.0"]] },
 ];
 
-const ONGOING = [
-  { title: "Communication vs. load balancing in mixture-of-experts models", body: "Expert placement as a distributed computing problem with routing-driven random demands: converse bounds, and placements learned from observed routing data." },
-  { title: "Beyond independent sampling", body: "Extending the limits to correlated demands, with counting and min-entropy converse arguments." },
-  { title: "Certified resource budgets", body: "Distribution-free, finite-sample guarantees for system budgets calibrated from data." },
-];
 
 const INTERESTS = [
   "Fundamental limits of distributed computing and learning",
@@ -1561,25 +1555,14 @@ function About() {
 
       <div className="mt-20 grid grid-cols-1 gap-6 lg:grid-cols-2">
         <motion.div {...rise(0)} className="liquid-glass rounded-[1.5rem] p-6 md:p-8">
-          <Kicker>// What I’m working on next</Kicker>
+          <Kicker>// Research interests</Kicker>
           <p className="font-heading text-2xl italic leading-snug text-white md:text-3xl">
-            Exact limits for large-model training.
+            Different graphs, the same underlying question.
           </p>
           <p className="mt-4 max-w-[60ch] font-body text-sm leading-relaxed text-white/85 md:text-base">
-            I’m bringing this toolkit to the communication and load-balancing tradeoff of mixture-of-experts models, where the
-            router samples the requested computations at every step, together with finite-sample guarantees for placements
-            learned from observed routing data.
+            The same toolkit — matching converses paired with constructions that achieve them — carries across these areas.
           </p>
-          <ul className="mt-6 flex flex-col gap-4 border-t border-white/15 pt-5">
-            {ONGOING.map((o) => (
-              <li key={o.title}>
-                <div className="font-body text-sm font-medium text-white">{o.title}</div>
-                <p className="mt-1 font-body text-sm leading-snug text-white/80">{o.body}</p>
-              </li>
-            ))}
-          </ul>
-          <div className="mt-6 font-mono text-[11px] uppercase tracking-[0.15em] text-white/70">Also interested in</div>
-          <ul className="mt-3 flex flex-wrap gap-2">
+          <ul className="mt-6 flex flex-wrap gap-2">
             {INTERESTS.map((t) => (
               <li key={t} className="rounded-full border border-white/15 px-3 py-1 font-body text-xs text-white/70">{t}</li>
             ))}
@@ -2000,8 +1983,8 @@ function Contact() {
         </motion.p>
         <motion.p {...rise(0.5)} className="mt-2 font-mono text-xs text-white/70">Javad Maheri · Sophia Antipolis, France · Sorbonne Université · EURECOM</motion.p>
         <motion.div {...rise(0.6)} className="mt-8 flex flex-wrap items-center justify-center gap-3">
-          <a href="mailto:j.maheri95@gmail.com" className="liquid-glass-strong focus-ring flex items-center gap-2 rounded-full px-5 py-2.5 font-body text-sm font-medium text-white">
-            j.maheri95@gmail.com <ArrowUpRight />
+          <a href="mailto:Javad.Maheri@eurecom.fr" className="liquid-glass-strong focus-ring flex items-center gap-2 rounded-full px-5 py-2.5 font-body text-sm font-medium text-white">
+            Javad.Maheri@eurecom.fr <ArrowUpRight />
           </a>
         </motion.div>
         <motion.div {...rise(0.7)} className="mt-6">
@@ -2059,10 +2042,6 @@ const TOPICS = {
       { title: "Matching converses", body: "Information-theoretic lower bounds that the constructions meet, cutting inter-node communication to its provable minimum on MapReduce-style workloads." },
     ],
     gap: true,
-    next: {
-      text: "Next: mixture-of-experts models, where expert placement is a distributed computing problem whose demands are drawn by the router at every step.",
-      items: ["Communication vs. load balancing", "Converse bounds for routing-driven demands", "Placements learned from routing data"],
-    },
   },
   "hypergraph-partitioning": {
     kicker: "Combinatorics & probability",
@@ -2083,10 +2062,6 @@ const TOPICS = {
       { title: "Exact combinatorics", body: "Enumerative and constructive arguments instead of concentration-of-measure heuristics, because the goal is a bound that is tight at finite size, not only asymptotically." },
       { title: "Structure in complete hypergraphs", body: "Related work constructs Hamiltonian decompositions of complete k-uniform hypergraphs: explicit structure inside the most symmetric hypergraphs." },
     ],
-    next: {
-      text: "Beyond independent sampling: extending these limits to correlated demands, with counting and min-entropy converse arguments.",
-      items: ["Correlated demands", "Min-entropy converses", "Distribution-free, finite-sample guarantees"],
-    },
   },
   "graph-learning": {
     kicker: "Machine learning",
@@ -2324,8 +2299,8 @@ function ContactBand() {
           <p className="mt-3 font-body text-sm text-white/80">Questions about this work or an idea for a collaboration? Write to me.</p>
         </div>
         <div className="flex flex-wrap items-center gap-3">
-          <a href="mailto:j.maheri95@gmail.com" className="liquid-glass-strong focus-ring flex h-11 items-center gap-2 rounded-full px-5 font-body text-sm font-medium text-white transition-colors hover:bg-white/10">
-            j.maheri95@gmail.com <ArrowUpRight />
+          <a href="mailto:Javad.Maheri@eurecom.fr" className="liquid-glass-strong focus-ring flex h-11 items-center gap-2 rounded-full px-5 font-body text-sm font-medium text-white transition-colors hover:bg-white/10">
+            Javad.Maheri@eurecom.fr <ArrowUpRight />
           </a>
           <SocialRow only={["Google Scholar", "LinkedIn", "ORCID", "GitHub", "EURECOM profile", "CV (PDF)"]} />
         </div>
